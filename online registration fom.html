@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Registration Form</title>
+  <link rel="stylesheet"href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Registration Form</h2>
+    <form>
+      <!-- Username -->
+      <div>
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter username" required>
+      </div>
+
+      <!-- Password -->
+      <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required>
+      </div>
+
+      <!-- Confirm Password -->
+      <div>
+        <label for="confirm">Confirm Password</label>
+        <input type="password" id="confirm" name="confirm" placeholder="Re-enter password" required>
+      </div>
+
+      <!-- Full Name -->
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+      </div>
+
+      <!-- Phone Number -->
+      <div>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+      </div>
+
+      <!-- Date of Birth -->
+      <div>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+
+      <!-- Passport Size Photo -->
+      <div>
+        <label for="photo">Upload Passport Size Photo</label>
+        <input type="file" id="photo" name="photo" accept="image/*" required>
+      </div>
+
+      <!-- Gender -->
+      <div>
+        <label>Gender</label>
+        <div class="gender-options">
+          <label><input type="radio" name="gender" value="male" required> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="other"> Other</label>
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div>
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3" placeholder="Enter your address" required></textarea>
+      </div>
+
+      <!-- Profession -->
+      <div>
+        <label for="course">course</label>
+        <select id="profession" name="profession" required multiple>
+          <option value="student">Student</option>
+          <option value="teacher">Teacher</option>
+          <option value="engineer">Engineer</option>
+          <option value="doctor">Doctor</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <!-- Submit -->
+      <div>
+        <button type="submit">Register</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
